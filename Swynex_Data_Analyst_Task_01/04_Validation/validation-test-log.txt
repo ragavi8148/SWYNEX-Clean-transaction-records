@@ -1,0 +1,13 @@
+SWYNEX TASK 01 - VALIDATION REPORT
+
+T01 - Normal input: PASS
+Expected: Dataset processed and all output files created
+Observed: Accepted=483, Quarantined=17, Output files created=True, Record counts consistent=True
+
+T02 - Empty input: PASS
+Expected: Program rejects empty dataset
+Observed: Input dataset is empty.
+
+T03 - Missing price constraint: PASS
+Expected: Record with missing price is quarantined
+Observed: Quarantined=1, Accepted=0, Correctly quarantined=True

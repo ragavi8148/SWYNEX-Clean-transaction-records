@@ -1,0 +1,9 @@
+metric,count
+Original records,525
+Exact duplicate records removed,25
+Records after duplicate removal,500
+Repeated Order ID records for review,0
+Invalid date records,10
+Missing or invalid unit_price records,8
+Quarantined records,17
+Accepted records,483
